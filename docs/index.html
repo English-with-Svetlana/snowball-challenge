@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b4c"><title>Christmas Chaos · Snowball Challenge</title>
+<link rel="preload" as="font" type="font/woff2" href="./assets/Fraunces-variable.7dc0dd18aeeae320.woff2" crossorigin>
+<link rel="preload" as="image" href="./assets/background.976d0cb8cd6b0844.webp" fetchpriority="high"><link rel="stylesheet" href="./assets/game.a98be715489ffc0c.css">
+<script>(()=>{const n="7fd0719027a60f16",e=new URL(location.href),r="_snowball_release",u=/^[a-f0-9]{16}$/,s=e.searchParams.get(r);if(s===n){e.searchParams.delete(r);try{history.replaceState(history.state,"",e)}catch{}}let c=!1,t=!1,i=!1;async function a(){if(!(c||t||i||document.hidden)){i=!0;try{const f=new URL("release.json",e);f.searchParams.set("_check",String(Date.now()));const h=await fetch(f,{cache:"no-store",credentials:"same-origin"});if(!h.ok)return;const{version:o}=await h.json();if(c||!u.test(o)||o===n||s&&s!==n)return;e.searchParams.set(r,o),t=!0,location.replace(e),clearInterval(l)}catch{t=!1}finally{i=!1}}}const l=setInterval(a,3e4);document.addEventListener("visibilitychange",a),window.snowballRelease={begin(){return t?!1:(c=!0,clearInterval(l),document.removeEventListener("visibilitychange",a),!0)}},a()})();
+</script>
+<link rel="preload" as="image" href="./assets/1.245e1c81ef06745e.webp">
+<link rel="preload" as="image" href="./assets/2.0cd64f85eb7808ed.webp">
+<link rel="preload" as="image" href="./assets/3.20de50579e057d00.webp">
+<script type="module" src="./assets/game.f043ef6dc82b7584.js"></script>
+</head>
+<body>
+<main class="stage" aria-label="Snowball Challenge"><div class="scene">
+<img class="backdrop" src="./assets/background.976d0cb8cd6b0844.webp" alt="" draggable="false">
+<canvas id="snow" width="1280" height="720" aria-hidden="true"></canvas>
+<section id="start" class="screen"><div class="card">
+<h1>Snowball Challenge</h1><p>Read the description.<br>Throw snowballs at the two wrong snowmen.<br>Keep the correct snowman!</p>
+<button class="framed" id="play" disabled>Loading…</button><p id="load-status" role="status" class="load-status"></p>
+</div></section>
+<section id="gameplay" hidden aria-label="Snowman challenge">
+<div class="top-row"><p id="description" aria-live="polite"></p><div id="counter" class="framed" aria-label="Round">1 / 15</div></div>
+<div id="snowmen" role="group" aria-label="Choose the two wrong snowmen"></div>
+<img id="basket" src="./assets/snowball-basket.0ce1d6fd4bc4a368.webp" alt="Basket of snowballs" draggable="false">
+<img id="projectile" src="./assets/snowball.ce1a7d67bc82df9f.webp" alt="" hidden>
+</section>
+<div id="particles" aria-hidden="true"></div>
+<section id="finish" class="screen" hidden><div class="card">
+<h2 tabindex="-1">Well done!</h2><img class="trophy" src="./assets/ui-trophy.9010a2806236bc70.webp" fetchpriority="low" loading="lazy" alt="Trophy" draggable="false"><p>You've completed all 15 rounds!</p><p id="mistakes"></p>
+</div></section>
+<noscript>Turn on JavaScript to play Snowball Challenge.</noscript>
+</div></main>
+</body></html>
